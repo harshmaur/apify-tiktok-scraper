@@ -1,4 +1,6 @@
 # TikTok Scraper — MCP server and agent skill
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-harshmaur-apify-tiktok-scraper-016d1b67/badge.svg)](https://www.tensorblock.co/mcp/servers/github-harshmaur-apify-tiktok-scraper-016d1b67)
+
 
 Let an AI agent read TikTok. This repo connects Claude, Cursor, Codex and other MCP clients or skill-aware agents to the [TikTok Scraper](https://apify.com/harshmaur/tiktok-scraper) Apify Actor.
 
